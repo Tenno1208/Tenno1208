@@ -215,6 +215,24 @@ Free
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:D4AF37,100:0D0D0D&height=4" />
 
+✒️ Jurnal & Catatan
+<table align="center" width="100%">
+<tr>
+<th align="left">Tulisan Terbaru</th>
+<th align="left">Topik</th>
+<th align="left">Akses</th>
+</tr>
+<tr>
+<td><b>Halo Dunia! Perkenalkan, Saya M. Tenno Haika Avvatar</b></td>
+<td><code>Perkenalan</code> <code>Magang</code> <code>Coding</code></td>
+<td><a href="https://mtennohaikaavvatar.blogspot.com/2026/12/halo-dunia-perkenalkan-saya-m-tenno.html"><b>Baca Artikel →</b></a></td>
+</tr>
+</table>
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0D0D,50:D4AF37,100:0D0D0D&height=4" />
+
 🔮 Kanal Kontak
 <div align="center">
 <a href="mailto:tenoavatar@gmail.com">
@@ -228,6 +246,9 @@ Free
 </a>
 <a href="https://wa.me/6281334891651">
 <img src="https://img.shields.io/badge/WhatsApp-0D0D0D?style=for-the-badge&logo=whatsapp&logoColor=D4AF37" />
+</a>
+<a href="https://mtennohaikaavvatar.blogspot.com">
+<img src="https://img.shields.io/badge/Blog-0D0D0D?style=for-the-badge&logo=blogger&logoColor=D4AF37" />
 </a>
 </div>
 
